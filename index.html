@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+<!-- ===== معلومات غوغل (SEO) ===== -->
+<title>Bader Rajif Academy | التحضير لامتحان TOLC والدراسة في إيطاليا</title>
+<meta name="description" content="أكاديمية بدر رجيف: منصة مجانية للتحضير لامتحان TOLC وتعلّم اللغة الإيطالية. اختبارات في الرياضيات والفيزياء والكيمياء والبيولوجيا والمنطق مع شرح لكل إجابة.">
+<meta name="keywords" content="TOLC, TOLC-I, TOLC-B, TOLC-F, الدراسة في إيطاليا, تعلم الإيطالية, امتحان القبول الجامعي إيطاليا, Bader Rajif Academy, أكاديمية بدر رجيف">
+<meta name="author" content="Bader Rajif">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0c2340">
+
+<!-- ضع هنا كود التحقق من Google Search Console (الخطوة 4 في الدليل) -->
+<!-- <meta name="google-site-verification" content="ضع_الكود_هنا"> -->
+
+<!-- مشاركة الرابط على واتساب وفيسبوك -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bader Rajif Academy — طريقك نحو الجامعة الإيطالية">
+<meta property="og:description" content="اختبارات TOLC مجانية مع شرح، ودروس في اللغة الإيطالية.">
+<meta property="og:image" content="icon-512.png">
+<meta property="og:locale" content="ar_AR">
+
+<!-- تطبيق قابل للتثبيت -->
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "name": "Bader Rajif Academy",
+  "alternateName": "أكاديمية بدر رجيف",
+  "description": "منصة مجانية للتحضير لامتحان TOLC وتعلّم اللغة الإيطالية للطلاب العرب.",
+  "inLanguage": ["ar", "it"]
+}
+</script>
+
+<style>
+:root{
+  --navy:#0c2340;
+  --navy-2:#13365e;
+  --teal:#0e7c86;
+  --teal-soft:#e3f4f5;
+  --gold:#f2b544;
+  --ink:#14213d;
+  --muted:#5b6b82;
+  --line:#e3e8ef;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --ok:#16a34a;
+  --ok-soft:#dcfce7;
+  --bad:#dc2626;
+  --bad-soft:#fee2e2;
+  --radius:18px;
+  --shadow:0 6px 24px rgba(12,35,64,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:"Cairo",system-ui,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.7;
+  -webkit-tap-highlight-color:transparent;
+}
+button{font-family:inherit;cursor:pointer}
+a{color:var(--teal)}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+.hidden{display:none!important}
+
+/* ===== شريط التنقل ===== */
+.nav{
+  position:sticky;top:0;z-index:20;
+  background:rgba(12,35,64,.96);backdrop-filter:blur(8px);
+  color:#fff;
+}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;color:#fff;text-decoration:none}
+.brand img{width:34px;height:34px;border-radius:9px}
+.brand small{display:block;font-weight:400;font-size:11px;opacity:.75;line-height:1}
+.nav-links{display:flex;gap:4px}
+.nav-links a{color:#dbe6f3;text-decoration:none;font-size:14px;padding:6px 10px;border-radius:8px}
+.nav-links a:hover{background:rgba(255,255,255,.1)}
+#installBtn{
+  background:var(--gold);color:var(--navy);border:none;font-weight:700;
+  padding:7px 14px;border-radius:10px;font-size:14px
+}
+
+/* ===== الواجهة الرئيسية ===== */
+.hero{
+  background:
+    radial-gradient(circle at 15% 20%,rgba(14,124,134,.55),transparent 55%),
+    linear-gradient(140deg,var(--navy),var(--navy-2));
+  color:#fff;padding:48px 0 70px;position:relative;overflow:hidden
+}
+.hero .flag{position:absolute;top:0;left:0;right:0;height:5px;
+  background:linear-gradient(90deg,#009246 33%,#fff 33% 66%,#ce2b37 66%)}
+.hero h1{font-size:clamp(28px,6vw,44px);line-height:1.25;margin:0 0 12px;font-weight:800}
+.hero h1 span{color:var(--gold)}
+.hero p{font-size:clamp(15px,3.6vw,18px);opacity:.9;max-width:560px;margin:0 0 26px}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.btn{
+  border:none;border-radius:12px;padding:13px 22px;font-size:16px;font-weight:700;
+  transition:transform .15s,box-shadow .15s
+}
+.btn:active{transform:scale(.97)}
+.btn-gold{background:var(--gold);color:var(--navy);box-shadow:0 6px 18px rgba(242,181,68,.35)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.25)}
+.btn-primary{background:var(--teal);color:#fff;width:100%}
+.btn-light{background:var(--teal-soft);color:var(--teal);width:100%}
+
+/* ===== لوحة التقدم ===== */
+.stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:12px;
+  margin-top:-42px;position:relative;z-index:2
+}
+.stat{background:var(--card);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow);text-align:center}
+.stat b{display:block;font-size:26px;color:var(--navy);line-height:1.2}
+.stat span{font-size:13px;color:var(--muted)}
+
+section.block{padding:34px 0 8px}
+.title{display:flex;align-items:end;justify-content:space-between;margin-bottom:14px}
+.title h2{margin:0;font-size:22px}
+.title p{margin:0;color:var(--muted);font-size:14px}
+
+/* ===== بطاقات المواد ===== */
+.subjects{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.subject{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px;text-align:right;box-shadow:var(--shadow);
+  transition:transform .15s,border-color .15s
+}
+.subject:hover{transform:translateY(-3px);border-color:var(--teal)}
+.subject .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  font-size:24px;margin-bottom:10px
+}
+.subject h3{margin:0;font-size:18px}
+.subject .meta{font-size:13px;color:var(--muted);margin:2px 0 10px}
+.bar{height:7px;background:var(--line);border-radius:10px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:10px;width:0;transition:width .5s}
+
+.exam-card{
+  background:linear-gradient(135deg,#fff7e6,#fff);
+  border:1px solid #f6dfae;border-radius:var(--radius);
+  padding:20px;display:flex;gap:16px;align-items:center;justify-content:space-between;
+  flex-wrap:wrap;margin-top:14px
+}
+.exam-card h3{margin:0 0 4px}
+.exam-card p{margin:0;color:var(--muted);font-size:14px}
+.exam-card .btn{background:var(--navy);color:#fff}
+
+/* ===== الإيطالية ===== */
+.it-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.flash{
+  perspective:800px;height:92px;border:none;background:none;padding:0
+}
+.flash .inner{
+  position:relative;width:100%;height:100%;transition:transform .45s;transform-style:preserve-3d
+}
+.flash.flip .inner{transform:rotateY(180deg)}
+.flash .face{
+  position:absolute;inset:0;backface-visibility:hidden;border-radius:14px;
+  display:grid;place-items:center;padding:8px;font-weight:700;font-size:16px;text-align:center
+}
+.flash .front{background:var(--card);border:1px solid var(--line);color:var(--navy);direction:ltr}
+.flash .back{background:var(--teal);color:#fff;transform:rotateY(180deg)}
+.card{background:var(--card);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow);margin-top:14px}
+.card h3{margin-top:0}
+.row{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line)}
+.row:last-child{border:none}
+.row .it{direction:ltr;font-weight:700;color:var(--navy)}
+
+/* ===== عن TOLC والأسئلة الشائعة ===== */
+.about{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.about .card{margin:0}
+details{background:var(--card);border-radius:14px;padding:14px 18px;margin-bottom:10px;box-shadow:var(--shadow)}
+summary{font-weight:700;cursor:pointer}
+details p{margin:8px 0 0;color:var(--muted)}
+
+/* ===== شاشة الاختبار ===== */
+.quiz-view{min-height:100vh;background:var(--bg)}
+.quiz-top{
+  background:var(--navy);color:#fff;position:sticky;top:0;z-index:5
+}
+.quiz-top .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
+.quiz-top button{background:rgba(255,255,255,.12);border:none;color:#fff;padding:6px 12px;border-radius:9px}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;background:rgba(255,255,255,.12);padding:4px 12px;border-radius:9px}
+.timer.low{background:var(--bad)}
+.qprog{height:5px;background:rgba(255,255,255,.15)}
+.qprog i{display:block;height:100%;background:var(--gold);width:0;transition:width .3s}
+.qbox{max-width:680px;margin:0 auto;padding:22px 16px 40px}
+.qnum{color:var(--muted);font-size:14px;font-weight:600}
+.qtext{font-size:21px;margin:6px 0 18px;line-height:1.6}
+.opt{
+  display:flex;align-items:center;gap:12px;width:100%;text-align:right;
+  background:var(--card);border:2px solid var(--line);border-radius:14px;
+  padding:14px 16px;margin-bottom:10px;font-size:17px;color:var(--ink);
+  transition:border-color .15s,background .15s
+}
+.opt:hover:not(:disabled){border-color:var(--teal)}
+.opt .k{
+  flex:none;width:30px;height:30px;border-radius:9px;background:var(--bg);
+  display:grid;place-items:center;font-weight:800;font-size:14px;color:var(--muted)
+}
+.opt.ok{border-color:var(--ok);background:var(--ok-soft)}
+.opt.bad{border-color:var(--bad);background:var(--bad-soft)}
+.opt:disabled{cursor:default}
+.explain{
+  background:var(--teal-soft);border-radius:14px;padding:12px 16px;margin:6px 0 14px;
+  color:var(--navy);font-size:15px
+}
+.result{text-align:center;padding-top:30px}
+.ring{
+  width:150px;height:150px;border-radius:50%;margin:0 auto 16px;display:grid;place-items:center;
+}
+.ring div{
+  width:118px;height:118px;border-radius:50%;background:var(--bg);display:grid;place-items:center;
+  font-size:32px;font-weight:800;color:var(--navy)
+}
+.result h2{margin:0 0 6px}
+.result p{color:var(--muted);margin:0 0 20px}
+.result .btn{margin-bottom:10px}
+
+footer{background:var(--navy);color:#b9c7d8;text-align:center;padding:28px 16px;margin-top:40px;font-size:14px}
+footer b{color:#fff}
+footer i{display:block;margin-top:4px;color:var(--gold);font-style:normal}
+
+@media (max-width:640px){
+  .nav-links{display:none}
+  .stats{gap:8px}
+  .stat{padding:12px 6px}
+  .stat b{font-size:21px}
+  .stat span{font-size:12px}
+  .subjects{grid-template-columns:1fr 1fr}
+  .subject{padding:14px}
+  .subject h3{font-size:16px}
+}
+</style>
+</head>
+
+<body>
+
+<!-- ================= الصفحة الرئيسية ================= -->
+<div id="homeView">
+
+  <nav class="nav">
+    <div class="wrap">
+      <a class="brand" href="#">
+        <img src="icon-192.png" alt="شعار Bader Rajif Academy">
+        <div>Bader Rajif Academy<small>أكاديمية بدر رجيف</small></div>
+      </a>
+      <div class="nav-links">
+        <a href="#subjects">المواد</a>
+        <a href="#italian">الإيطالية</a>
+        <a href="#tolc">عن TOLC</a>
+        <a href="#faq">أسئلة شائعة</a>
+      </div>
+      <button id="installBtn" class="hidden">📲 ثبّت التطبيق</button>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="flag"></div>
+    <div class="wrap">
+      <h1>طريقك نحو <span>الجامعة الإيطالية</span> يبدأ من هنا</h1>
+      <p>استعد لامتحان TOLC بأسئلة مشروحة في الرياضيات والفيزياء والكيمياء والبيولوجيا والمنطق، وتعلّم الإيطالية خطوة بخطوة. مجاناً.</p>
+      <div class="cta">
+        <button class="btn btn-gold" onclick="startExam()">⏱️ ابدأ امتحاناً تجريبياً</button>
+        <a href="#subjects" class="btn btn-ghost" style="text-decoration:none">تصفّح المواد</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <div class="stats">
+      <div class="stat"><b id="statSolved">0</b><span>سؤال محلول</span></div>
+      <div class="stat"><b id="statAcc">0%</b><span>نسبة الدقة</span></div>
+      <div class="stat"><b id="statTotal">0</b><span>سؤال متاح</span></div>
+    </div>
+
+    <section class="block" id="subjects">
+      <div class="title">
+        <div><h2>📚 المواد الدراسية</h2><p>اختر مادة وابدأ التدريب</p></div>
+      </div>
+      <div class="subjects" id="subjectGrid"></div>
+
+      <div class="exam-card">
+        <div>
+          <h3>⏱️ الامتحان التجريبي الشامل</h3>
+          <p>15 سؤالاً عشوائياً من كل المواد مع مؤقّت 20 دقيقة، كما في الامتحان الحقيقي.</p>
+        </div>
+        <button class="btn" onclick="startExam()">ابدأ الآن</button>
+      </div>
+    </section>
+
+    <section class="block" id="italian">
+      <div class="title">
+        <div><h2>🇮🇹 تعلّم الإيطالية</h2><p>اضغط على البطاقة لترى المعنى</p></div>
+      </div>
+      <div class="it-grid" id="flashGrid"></div>
+
+      <div class="card">
+        <h3 id="grammarTitle"></h3>
+        <p id="grammarNote" style="color:var(--muted);margin-top:-6px"></p>
+        <div id="grammarList"></div>
+      </div>
+    </section>
+
+    <section class="block" id="tolc">
+      <div class="title"><div><h2>🎓 ما هو امتحان TOLC؟</h2></div></div>
+      <div class="about">
+        <div class="card">
+          <h3>امتحان القبول الجامعي</h3>
+          <p>TOLC هو امتحان إلكتروني تنظّمه مؤسسة CISIA، وتعتمده جامعات إيطالية كثيرة للقبول في تخصصات مثل الهندسة والعلوم والاقتصاد والصيدلة.</p>
+        </div>
+        <div class="card">
+          <h3>أنواع متعددة</h3>
+          <p>لكل مجال نوعه الخاص، مثل TOLC-I للهندسة، وTOLC-B للأحياء، وTOLC-F للصيدلة، وTOLC-E للاقتصاد. تختلف المواد وعدد الأسئلة حسب النوع.</p>
+        </div>
+        <div class="card">
+          <h3>كيف تستعد معنا؟</h3>
+          <p>تدرّب يومياً على كل مادة، واقرأ شرح كل إجابة، ثم اختبر نفسك بالامتحان التجريبي الشامل مع المؤقّت لتعتاد على ضغط الوقت.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="faq">
+      <div class="title"><div><h2>❓ أسئلة شائعة</h2></div></div>
+      <details>
+        <summary>هل الأكاديمية مجانية؟</summary>
+        <p>نعم، كل الاختبارات والدروس مجانية بالكامل.</p>
+      </details>
+      <details>
+        <summary>هل أحتاج إلى إنشاء حساب؟</summary>
+        <p>لا. يُحفظ تقدّمك تلقائياً على جهازك.</p>
+      </details>
+      <details>
+        <summary>كيف أثبّت الأكاديمية كتطبيق على هاتفي؟</summary>
+        <p>على أندرويد: افتح الموقع في Chrome ثم اضغط زر «ثبّت التطبيق» أو من القائمة ⋮ اختر «إضافة إلى الشاشة الرئيسية». على آيفون: افتحه في Safari ثم زر المشاركة ← «إضافة إلى الشاشة الرئيسية».</p>
+      </details>
+      <details>
+        <summary>هل هذه الأسئلة من الامتحان الرسمي؟</summary>
+        <p>لا، هي أسئلة تدريبية بنفس أسلوب الامتحان. للمعلومات الرسمية راجع موقع CISIA.</p>
+      </details>
+    </section>
+
+    <div class="card" style="text-align:center">
+      <h3 style="margin-bottom:6px">🔄 إعادة ضبط التقدّم</h3>
+      <p style="color:var(--muted);margin-top:0">لمسح كل النتائج والبدء من جديد</p>
+      <button class="btn btn-light" style="max-width:260px" onclick="resetProgress()">مسح التقدّم</button>
+    </div>
+
+  </main>
+
+  <footer>
+    <b>Bader Rajif Academy</b> © <span id="year"></span>
+    <i>Impara oggi, costruisci il tuo futuro.</i>
+  </footer>
+</div>
+
+<!-- ================= شاشة الاختبار ================= -->
+<div id="quizView" class="quiz-view hidden">
+  <div class="quiz-top">
+    <div class="wrap">
+      <button onclick="goHome()">✕ خروج</button>
+      <b id="quizTitle"></b>
+      <span id="timer" class="timer hidden">20:00</span>
+    </div>
+    <div class="qprog"><i id="qprog"></i></div>
+  </div>
+
+  <div class="qbox" id="qbox">
+    <div id="questionArea">
+      <div class="qnum" id="qnum"></div>
+      <div class="qtext" id="qtext"></div>
+      <div id="opts"></div>
+      <div id="explain" class="explain hidden"></div>
+      <button class="btn btn-primary hidden" id="nextBtn" onclick="nextQuestion()">السؤال التالي ←</button>
+    </div>
+
+    <div id="resultArea" class="result hidden">
+      <div class="ring" id="ring"><div id="ringText">0%</div></div>
+      <h2 id="resultTitle"></h2>
+      <p id="resultText"></p>
+      <button class="btn btn-primary" onclick="retry()">🔁 أعد المحاولة</button>
+      <button class="btn btn-light" onclick="goHome()">العودة للرئيسية</button>
+    </div>
+  </div>
+</div>
+
+<script src="questions.js"></script>
+<script>
+/* ================= التخزين ================= */
+function load(){
+  try{ return JSON.parse(localStorage.getItem("bra-progress")) || {}; }catch(e){ return {}; }
+}
+function save(){
+  try{ localStorage.setItem("bra-progress", JSON.stringify(progress)); }catch(e){}
+}
+let progress = load(); // { math: {solved:[indexes], right:n, tries:n}, ... }
+
+function sp(key){
+  if(!progress[key]) progress[key] = { solved:[], right:0, tries:0 };
+  return progress[key];
+}
+
+/* ================= الصفحة الرئيسية ================= */
+function renderHome(){
+  const grid = document.getElementById("subjectGrid");
+  grid.innerHTML = "";
+  let solved = 0, right = 0, tries = 0, total = 0;
+
+  Object.entries(SUBJECTS).forEach(([key, s]) => {
+    const p = sp(key);
+    const n = s.questions.length;
+    const done = p.solved.filter(i => i < n).length;
+    const pct = Math.round(done / n * 100);
+    solved += done; right += p.right; tries += p.tries; total += n;
+
+    const b = document.createElement("button");
+    b.className = "subject";
+    b.onclick = () => startSubject(key);
+    b.innerHTML = `
+      <div class="ico" style="background:${s.color}18">${s.icon}</div>
+      <h3>${s.name}</h3>
+      <div class="meta">${n} سؤال · أنجزت ${pct}%</div>
+      <div class="bar"><i style="width:${pct}%;background:${s.color}"></i></div>`;
+    grid.appendChild(b);
+  });
+
+  document.getElementById("statSolved").textContent = solved;
+  document.getElementById("statAcc").textContent = tries ? Math.round(right / tries * 100) + "%" : "—";
+  document.getElementById("statTotal").textContent = total;
+}
+
+function renderItalian(){
+  const fg = document.getElementById("flashGrid");
+  ITALIAN.words.forEach(([it, ar]) => {
+    const b = document.createElement("button");
+    b.className = "flash";
+    b.innerHTML = `<div class="inner"><div class="face front">${it}</div><div class="face back">${ar}</div></div>`;
+    b.onclick = () => b.classList.toggle("flip");
+    fg.appendChild(b);
+  });
+  document.getElementById("grammarTitle").textContent = ITALIAN.grammarTitle;
+  document.getElementById("grammarNote").textContent = ITALIAN.grammarNote;
+  document.getElementById("grammarList").innerHTML = ITALIAN.grammar
+    .map(([it, ar]) => `<div class="row"><span class="it">${it}</span><span>${ar}</span></div>`).join("");
+}
+
+/* ================= الاختبار ================= */
+let quiz = [], idx = 0, score = 0, answered = false, mode = "", currentKey = "";
+let timerId = null, timeLeft = 0;
+
+function shuffle(a){
+  a = a.slice();
+  for(let i = a.length - 1; i > 0; i--){
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+function startSubject(key){
+  mode = "subject"; currentKey = key;
+  const s = SUBJECTS[key];
+  quiz = shuffle(s.questions.map((q, i) => ({ ...q, key, i })));
+  openQuiz(s.icon + " " + s.name, 0);
+}
+
+function startExam(){
+  mode = "exam"; currentKey = "";
+  let all = [];
+  Object.entries(SUBJECTS).forEach(([key, s]) =>
+    s.questions.forEach((q, i) => all.push({ ...q, key, i })));
+  quiz = shuffle(all).slice(0, 15);
+  openQuiz("⏱️ امتحان تجريبي", 20 * 60);
+}
+
+function retry(){ mode === "exam" ? startExam() : startSubject(currentKey); }
+
+function openQuiz(title, seconds){
+  idx = 0; score = 0;
+  document.getElementById("quizTitle").textContent = title;
+  document.getElementById("homeView").classList.add("hidden");
+  document.getElementById("quizView").classList.remove("hidden");
+  document.getElementById("questionArea").classList.remove("hidden");
+  document.getElementById("resultArea").classList.add("hidden");
+  window.scrollTo(0, 0);
+  history.pushState({ quiz: true }, "");
+
+  clearInterval(timerId);
+  const t = document.getElementById("timer");
+  if(seconds){
+    timeLeft = seconds;
+    t.classList.remove("hidden", "low");
+    tick();
+    timerId = setInterval(tick, 1000);
+  } else {
+    t.classList.add("hidden");
+  }
+  showQuestion();
+}
+
+function tick(){
+  const t = document.getElementById("timer");
+  const m = String(Math.floor(timeLeft / 60)).padStart(2, "0");
+  const s = String(timeLeft % 60).padStart(2, "0");
+  t.textContent = m + ":" + s;
+  if(timeLeft <= 60) t.classList.add("low");
+  if(timeLeft <= 0){ clearInterval(timerId); showResult(true); return; }
+  timeLeft--;
+}
+
+function showQuestion(){
+  answered = false;
+  const q = quiz[idx];
+  document.getElementById("qnum").textContent =
+    `السؤال ${idx + 1} من ${quiz.length}` + (mode === "exam" ? " · " + SUBJECTS[q.key].name : "");
+  document.getElementById("qtext").textContent = q.q;
+  document.getElementById("qprog").style.width = (idx / quiz.length * 100) + "%";
+  document.getElementById("explain").classList.add("hidden");
+  document.getElementById("nextBtn").classList.add("hidden");
+
+  const box = document.getElementById("opts");
+  box.innerHTML = "";
+  const letters = ["A","B","C","D","E"];
+  q.o.forEach((text, i) => {
+    const b = document.createElement("button");
+    b.className = "opt";
+    b.innerHTML = `<span class="k">${letters[i]}</span><span></span>`;
+    b.lastChild.textContent = text;
+    // الأرقام والمعادلات تُكتب من اليسار لليمين حتى تظهر −3 بشكل صحيح
+    if(!/[؀-ۿ]/.test(text)) b.lastChild.dir = "ltr";
+    b.onclick = () => answer(i);
+    box.appendChild(b);
+  });
+}
+
+function answer(i){
+  if(answered) return;
+  answered = true;
+  const q = quiz[idx];
+  const btns = document.querySelectorAll("#opts .opt");
+  btns.forEach(b => b.disabled = true);
+  btns[q.a].classList.add("ok");
+
+  const p = sp(q.key);
+  p.tries++;
+  if(!p.solved.includes(q.i)) p.solved.push(q.i);
+
+  const ex = document.getElementById("explain");
+  if(i === q.a){
+    score++; p.right++;
+    ex.innerHTML = "✅ <b>إجابة صحيحة!</b>" + (q.e ? " " : "");
+  } else {
+    btns[i].classList.add("bad");
+    ex.innerHTML = "❌ <b>الإجابة الصحيحة: <bdi>" + q.o[q.a] + "</bdi></b>" + (q.e ? "<br>" : "");
+  }
+  if(q.e) ex.append(q.e);
+  ex.classList.remove("hidden");
+  save();
+
+  const nb = document.getElementById("nextBtn");
+  nb.textContent = idx === quiz.length - 1 ? "عرض النتيجة 🏁" : "السؤال التالي ←";
+  nb.classList.remove("hidden");
+  nb.scrollIntoView({ behavior:"smooth", block:"nearest" });
+}
+
+function nextQuestion(){
+  idx++;
+  if(idx < quiz.length){ showQuestion(); window.scrollTo(0, 0); }
+  else showResult(false);
+}
+
+function showResult(timeUp){
+  clearInterval(timerId);
+  document.getElementById("qprog").style.width = "100%";
+  document.getElementById("questionArea").classList.add("hidden");
+  document.getElementById("resultArea").classList.remove("hidden");
+
+  const pct = Math.round(score / quiz.length * 100);
+  const color = pct >= 70 ? "var(--ok)" : pct >= 40 ? "var(--gold)" : "var(--bad)";
+  document.getElementById("ring").style.background =
+    `conic-gradient(${color} ${pct * 3.6}deg, var(--line) 0)`;
+  document.getElementById("ringText").textContent = pct + "%";
+  document.getElementById("resultTitle").textContent =
+    timeUp ? "⏰ انتهى الوقت!" : pct >= 70 ? "🎉 ممتاز!" : pct >= 40 ? "👍 جيد، واصل التدريب" : "💪 لا تستسلم!";
+  document.getElementById("resultText").textContent =
+    `أجبت إجابة صحيحة عن ${score} من ${quiz.length} أسئلة.`;
+  window.scrollTo(0, 0);
+}
+
+function goHome(){
+  clearInterval(timerId);
+  document.getElementById("quizView").classList.add("hidden");
+  document.getElementById("homeView").classList.remove("hidden");
+  renderHome();
+  document.getElementById("subjects").scrollIntoView();
+}
+
+// زر الرجوع في الهاتف يعيدك للرئيسية بدل الخروج من الموقع
+window.addEventListener("popstate", () => {
+  if(!document.getElementById("quizView").classList.contains("hidden")) goHome();
+});
+
+function resetProgress(){
+  if(confirm("هل تريد مسح كل التقدّم؟")){
+    progress = {}; save(); renderHome();
+  }
+}
+
+/* ================= التطبيق (PWA) ================= */
+let installEvent = null;
+window.addEventListener("beforeinstallprompt", e => {
+  e.preventDefault();
+  installEvent = e;
+  document.getElementById("installBtn").classList.remove("hidden");
+});
+document.getElementById("installBtn").onclick = async () => {
+  if(!installEvent) return;
+  installEvent.prompt();
+  await installEvent.userChoice;
+  installEvent = null;
+  document.getElementById("installBtn").classList.add("hidden");
+};
+if("serviceWorker" in navigator && location.protocol.startsWith("http")){
+  navigator.serviceWorker.register("sw.js").catch(() => {});
+}
+
+document.getElementById("year").textContent = new Date().getFullYear();
+renderHome();
+renderItalian();
+</script>
+</body>
+</html>
