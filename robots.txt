@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://baderrajifacademy.github.io/sitemap.xml
